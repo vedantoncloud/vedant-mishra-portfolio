@@ -19,6 +19,40 @@
 @media(max-width:850px){.hero{grid-template-columns:1fr .72fr;gap:28px}.portraitWrap{width:280px}.navlinks{gap:14px}.navlinks a{font-size:11px}.stats{grid-template-columns:repeat(2,1fr)}.skillsGrid,.certGrid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:650px){.wrap{width:min(100% - 34px,540px)}.nav{padding:10px 0}.navlinks{display:none;position:absolute;top:62px;left:17px;right:17px;padding:18px;background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch}.navlinks.open{display:flex}.navlinks a{font-size:14px;padding:7px}.menuBtn{display:grid}.navright .pill{display:none}.hero{padding:118px 0 70px;min-height:auto;grid-template-columns:1fr;gap:38px}.hero h1{font-size:53px}.hero p{font-size:14px}.portraitWrap{justify-self:center;width:min(290px,78%);margin:0 auto}.portraitTag{left:-27px;bottom:28px}.orbit{right:-20px;top:38px}.heroMeta{margin-top:32px}.block{padding:78px 0!important}.sectionHead{display:block;margin-bottom:28px}.sectionHead p{margin-top:15px}.aboutGrid,.timeline,.projects{grid-template-columns:1fr}.aboutCard,.quoteCard{padding:25px}.quoteCard p{font-size:22px}.stats{gap:8px}.stat{padding:17px}.stat strong{font-size:23px}.skillsGrid,.certGrid{grid-template-columns:1fr 1fr}.skillCard{padding:18px}.projectVisual{height:185px}.projectBody{padding:21px}.contact{padding:34px 25px;grid-template-columns:1fr}.contact .pill{justify-self:start}.footer{flex-direction:column}.date{font-size:9px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+:root{--accent:#315efb;--accent2:#c9f36a}
+.hero{min-height:800px;grid-template-columns:1.12fr .88fr;gap:84px}
+.hero h1{max-width:760px;font-size:clamp(58px,7.2vw,94px);line-height:.99;letter-spacing:-.085em}
+.hero p{font-size:16px;max-width:590px}
+.portraitWrap{width:min(420px,100%)}
+.portraitFrame{border-radius:210px 210px 34px 34px;outline:1px solid color-mix(in srgb,var(--accent) 20%,transparent);outline-offset:10px}
+.portraitFrame img{object-position:center 18%;filter:saturate(.92)}
+.portraitTag{left:-56px;bottom:64px;padding:17px 20px}
+.orbit{right:-34px;width:88px;height:88px;color:var(--accent)}
+.sectionHead{margin-bottom:50px}
+.sectionHead h2{font-size:clamp(38px,5vw,60px)}
+.aboutGrid{grid-template-columns:1.1fr .9fr}
+.aboutCard{padding:38px}
+.quoteCard{padding:40px}
+.quoteCard p{font-size:clamp(24px,3vw,32px)}
+.stat{padding:25px;transition:transform .3s,border-color .3s}
+.stat:hover,.skillCard:hover,.cert:hover{transform:translateY(-5px);border-color:var(--accent)}
+.skillCard,.cert{transition:transform .3s,border-color .3s}
+.timelineCard{padding:32px;transition:transform .3s,border-color .3s}
+.timelineCard:hover{transform:translateY(-4px);border-color:var(--accent)}
+.project{box-shadow:0 8px 28px rgba(20,28,50,.035)}
+.projectVisual{height:245px}
+.projectVisual:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.09));pointer-events:none}
+.visualTitle{font-size:38px}
+.projectBody{padding:30px}
+.projectBody h3{font-size:23px}
+.projectBody p{font-size:14px}
+.contact{padding:68px}
+.contact h2{font-size:clamp(42px,5.4vw,68px)}
+.eyebrow{letter-spacing:.16em}
+.pill{padding:13px 20px}
+@media(max-width:850px){.hero{gap:42px}.hero h1{font-size:clamp(52px,7vw,72px)}}
+@media(max-width:650px){.hero{gap:38px}.hero h1{font-size:56px}.portraitWrap{width:min(290px,78%)}.portraitTag{left:-30px}.projectVisual{height:205px}.contact{padding:38px 26px}}
 </style>
 </head>
 <body>
@@ -33,9 +67,9 @@
 <div class="available"><i class="dot"></i> OPEN TO CLOUD & DEVOPS OPPORTUNITIES</div>
 <h1>I build cloud systems <span class="accent">that work.</span></h1>
 <div class="typeLine"><span id="typed">Cloud & DevOps Engineer</span><i class="cursor"></i></div>
-<p>I'm Vedant — a Cloud Computing student and engineer focused on building secure cloud platforms, reliable automation, and developer-friendly infrastructure. I turn ideas into practical systems with AWS, Python, Docker, and CI/CD.</p>
-<div class="heroActions"><a class="pill" href="#work">Explore my work ↘</a><a class="pill ghost" href="https://github.com/vedantoncloud" target="_blank" rel="noreferrer">GitHub ↗</a><a class="pill ghost" href="https://raw.githubusercontent.com/vedantoncloud/vedantoncloud.github.io/main/assets/Vedant_Mishra_Resume.pdf" target="_blank" rel="noreferrer">Resume ↗</a></div>
-<div class="heroMeta"><div class="metaItem"><strong>CloudOps-AI</strong><span>Flagship build</span></div><div class="metaItem"><strong>AWS · OCI</strong><span>Multicloud foundations</span></div><div class="metaItem"><strong>MIT-ADT</strong><span>B.Tech · Cloud Computing</span></div></div>
+<p>I’m Vedant Mishra — a Cloud & DevOps engineer in the making, focused on building secure cloud platforms, reliable automation, and developer-friendly infrastructure. I take systems from idea to implementation: designing workflows, writing code, testing failure paths, and making operations safer.</p>
+<div class="heroActions"><a class="pill" href="#work">Explore my work ↘</a><a class="pill ghost" href="https://github.com/vedantoncloud" target="_blank" rel="noreferrer">GitHub ↗</a><a class="pill ghost" href="https://github.com/vedantoncloud/vedantoncloud.github.io/raw/refs/heads/main/assets/Vedant_Mishra_Resume.pdf?download=1" download="Vedant_Mishra_Resume.pdf">Download resume ↓</a></div>
+<div class="heroMeta"><div class="metaItem"><strong>CloudOps-AI</strong><span>Flagship platform</span></div><div class="metaItem"><strong>AWS · OCI</strong><span>Cloud ecosystems</span></div><div class="metaItem"><strong>Build · Secure · Automate</strong><span>My engineering loop</span></div></div>
 </div>
 <div class="portraitWrap reveal"><div class="portraitFrame"><img src="./assets/vedant-profile.webp" alt="Vedant Mishra profile portrait" loading="eager" fetchpriority="high"></div><div class="portraitTag"><strong>Cloud-minded. Build-focused.</strong><span>PUNE, INDIA · IST</span></div><div class="orbit">☁</div></div>
 </section>
@@ -66,7 +100,12 @@
 <article class="project reveal" data-category="cloud backend"><div class="projectVisual green"><div class="visualLabel">SERVERLESS APPLICATION</div><div class="visualTitle">AWS Task Tracker</div><div class="visualOrb"></div><div class="visualCode">COGNITO · LAMBDA<br>DYNAMODB · API GW</div></div><div class="projectBody"><h3>AWS Serverless Task Tracker</h3><p>A serverless task-management application with Cognito authentication, API Gateway, Lambda business logic, and DynamoDB persistence.</p><div class="projectFoot"><div class="tags"><span class="tag">AWS</span><span class="tag">Lambda</span><span class="tag">DynamoDB</span></div><a class="projectLink" href="https://github.com/vedantoncloud/aws-serverless-task-tracker" target="_blank" rel="noreferrer">Explore repo ↗</a></div></div></article>
 <article class="project reveal" data-category="devops"><div class="projectVisual purple"><div class="visualLabel">AUTOMATION / LEARNING BUILD</div><div class="visualTitle">CI/CD Learning</div><div class="visualOrb"></div><div class="visualCode">GITHUB ACTIONS<br>BUILD · TEST · VERIFY</div></div><div class="projectBody"><h3>CI/CD Learning</h3><p>A practical learning repository documenting automated pipeline workflows and GitHub Actions runs, built while strengthening delivery fundamentals.</p><div class="projectFoot"><div class="tags"><span class="tag">GitHub Actions</span><span class="tag">CI/CD</span></div><a class="projectLink" href="https://github.com/vedantoncloud/cicd-learning" target="_blank" rel="noreferrer">Explore repo ↗</a></div></div></article>
 </div></section>
-<section class="wrap block" id="credentials"><div class="sectionHead reveal"><div><div class="eyebrow">05 / CREDENTIALS</div><h2>Learning, certified.</h2></div><p>Cloud credentials and continued learning across AWS and Oracle Cloud Infrastructure.</p></div>
+
+<section class="wrap block" id="build-notes"><div class="sectionHead reveal"><div><div class="eyebrow">05 / HOW I THINK</div><h2>Engineering is more<br>than making it run.</h2></div><p>I care about the decisions behind a working system: trust boundaries, failure paths, visibility, and repeatable delivery.</p></div>
+<div class="aboutGrid">
+<article class="aboutCard reveal"><div class="eyebrow">01 — SECURITY BY DESIGN</div><h3 style="font:700 22px Manrope;letter-spacing:-.04em;margin:12px 0">Least privilege, clear boundaries.</h3><p>Use scoped identities, explicit permissions, tenant-aware access, and auditable actions instead of relying on broad credentials or hidden assumptions.</p><div class="tags"><span class="tag">AWS STS</span><span class="tag">IAM</span><span class="tag">RBAC</span><span class="tag">Audit trails</span></div></article>
+<article class="aboutCard reveal"><div class="eyebrow">02 — RELIABLE DELIVERY</div><h3 style="font:700 22px Manrope;letter-spacing:-.04em;margin:12px 0">Automate the repeatable work.</h3><p>Build workflows that test changes early, package consistently, and make it easier to understand what shipped and what needs attention.</p><div class="tags"><span class="tag">Docker</span><span class="tag">GitHub Actions</span><span class="tag">CI/CD</span><span class="tag">Testing</span></div></article>
+</div></section><section class="wrap block" id="credentials"><div class="sectionHead reveal"><div><div class="eyebrow">05 / CREDENTIALS</div><h2>Learning, certified.</h2></div><p>Cloud credentials and continued learning across AWS and Oracle Cloud Infrastructure.</p></div>
 <div class="certGrid"><article class="cert reveal"><div class="seal">☁️</div><h3>AWS Certified Cloud Practitioner</h3><p>Amazon Web Services</p></article><article class="cert reveal"><div class="seal">◈</div><h3>OCI 2025 Multicloud Architect Professional</h3><p>Oracle Cloud Infrastructure</p></article><article class="cert reveal"><div class="seal">◇</div><h3>OCI 2025 Foundations Associate</h3><p>Oracle Cloud Infrastructure</p></article></div>
 <div class="aboutCard reveal" style="margin-top:18px"><div class="eyebrow">EDUCATION</div><h3 style="font:700 19px Manrope;margin:9px 0 3px">MIT Art, Design & Technology University · Pune</h3><p>B.Tech, Computer Science & Engineering — Cloud Computing · Pre-final year</p></div>
 </section>
