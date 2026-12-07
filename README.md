@@ -22,3 +22,7 @@ Project descriptions are based on the linked public repositories. Credentials an
 - GitHub: https://github.com/vedantoncloud
 - LinkedIn: https://www.linkedin.com/in/vedant-mishra-8b3987328/
 - Email: vedantmanikmishra@gmail.com
+
+
+## Deployment status
+The GitHub Pages workflow uses the repository's Pages deployment environment and attempts to enable Pages on first deployment.
